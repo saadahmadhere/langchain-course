@@ -3,6 +3,7 @@ import os
 from dotenv import load_dotenv
 from langchain_anthropic import ChatAnthropic
 from langchain_core.prompts import PromptTemplate
+from langchain_ollama import ChatOllama
 
 load_dotenv()
 
@@ -31,15 +32,16 @@ def main():
         input_variables=["information"], template=summary_template
     )
 
-    llm = ChatAnthropic(
-        model="claude-sonnet-4-5-20250929",
-        temperature=0 # this is not supported for sonnet 5. check docs. they support "thinking"
-        # max_tokens=,
-        # timeout=,
-        # max_retries=,
-        # base_url="...",
-        # Refer to API reference for full list of parameters
+    # llm = ChatAnthropic(
+    #     model="claude-sonnet-4-5-20250929",
+    #     temperature=0 # this is not supported for sonnet 5. check docs. 
+    # )
+
+    llm = ChatOllama(
+        model='gemma3:270m',
+        temperature=0
     )
+    
     chain = summary_prompt_template | llm
 
     response = chain.invoke(input={"information": info})
