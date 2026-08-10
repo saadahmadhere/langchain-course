@@ -1,0 +1,15 @@
+[{'signature': 'Er8CCokBCBAYAipA0oCAm9DLYEXKaHxdDeno9hsoNeT9qqGGYKWKrpNQMKGLlETrJiYtQAKGw9DlmarwWwTn+zQotXfCtMSkhj6AIDIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRjYjMwMzk0OC0zYjIzLTQzZDQtOTJhNC1mY2Y5ODc5NzgzY2QSDJovD46cGvBmm53yLxoMEbhNeB+xPyIq8b9ZIjDu9fT2IrEBZmhQQb6ONl5xanPlu164x7LkEZ3dP9f/PV2RLswZc2ejw8ZeBU0llIIqYz3HC4xol01HC0IgVxDR5jV3hRL9ewxDMXoKx/yAurAKiTPLlSoiOzW7DZoL38snirPcUi397Wb5vw4SfC9IvKYEuNYn8H8PAWJlz/7mJ4SNO9jwFQy6XyHZTstWlenWeLy3AxgB', 'thinking': '', 'type': 'thinking'}, {'text': "# Elon Musk: Summary & Facts\n\n## Short Summary\n\nElon Musk is a businessman and entrepreneur born on June 28, 1971, in Pretoria, South Africa. He has been the world's wealthiest person since 2021, with a net worth estimated at $424.7 billion as of May 2025. Musk leads several major companies, including Tesla (electric vehicles), SpaceX (space technology), and X (formerly Twitter), and briefly served as the de facto head of the Department of Government Efficiency (DOGE) under the Trump administration in early 2025. His career spans software (Zip2, X.com/PayPal), space exploration, electric vehicles, neurotechnology (Neuralink), and infrastructure (the Boring Company). He has become an increasingly polarizing public figure due to his political activities and controversial statements.\n\n## Two Interesting Facts\n\n1. **Immigrant Success Story**: Despite being born in South Africa, Musk emigrated to Canada in 1989 before eventually settling in the United States, where he built his business empire. He didn't become an American citizen until 2002—the same year he founded SpaceX.\n\n2. **From Co-Founder to Rival**: Musk co-founded OpenAI in 2015 to advance AI research safely, but later left the organization due to disagreements over its direction. Ironically, he later founded xAI as a competitor, partly in response to OpenAI's growing dominance in the AI boom of the 2020s.", 'type': 'text'}]
+
+Hello from langchain-course!
+
+# Elon Musk
+
+## Short Summary
+
+Elon Musk is a South African-born businessman and the world's wealthiest person (net worth ~$424.7 billion as of May 2025). He leads multiple major companies including Tesla, SpaceX, and X (formerly Twitter), and has been a controversial figure in technology, business, and politics, particularly following his involvement in the Trump administration and subsequent creation of his own political party.
+
+## Two Interesting Facts
+
+1. **Serial Entrepreneur from Early Days**: Musk's business career began in 1995 when he co-founded Zip2, followed by X.com (which became PayPal). The success of these early ventures provided the capital for his later ambitious projects in space exploration and electric vehicles.
+
+2. **From Trump Advisor to Political Rival**: In a dramatic political turn, Musk went from serving as senior advisor to President Trump and heading the Department of Government Efficiency (DOGE) in early 2025 to having a public feud with Trump, leaving the administration, and founding his own political party called the America Party.
