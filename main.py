@@ -6,26 +6,12 @@ from langchain.agents import create_agent
 from langchain.tools import tool
 from langchain_core.messages import HumanMessage
 from langchain_anthropic import ChatAnthropic
-from tavily import TavilyClient
-
-tavily = TavilyClient()
+from langchain_tavily import TavilySearch
 
 
-@tool
-def search(query: str) -> str:
-    """
-    Tool that searches over internet
-    Args:
-        query: The query to search for
-    Returns:
-        The search result
-    """
-    print(f"Searching from {query}")
-    return tavily.search(query=query)
-    return "New Delhi weather is sunny"
 
 llm = ChatAnthropic(model="claude-sonnet-4-5-20250929")
-tools = [search]
+tools = [TavilySearch()]
 agent = create_agent(model=llm, tools=tools)
 
 def main():
